@@ -1,5 +1,3 @@
-# Client
-
 The googet client has multiple subcommands, `googet help` will show info command
 help and `googet flags` will show available flags.
 
