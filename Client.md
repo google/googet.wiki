@@ -45,7 +45,7 @@ Uninstalls a package.
 googet remove <name>
 ```
 
-#### download
+### download
 Downloads a package. An optional 'download_dir' flag can be passed otherwise it downloads to the
 current working directory.
 
