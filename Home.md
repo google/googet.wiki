@@ -1,1 +1,1 @@
-Welcome to the googet wiki!
+GooGet (Googet's Obviously Only a Goofy Experimental Title) is a modular package repository solution primarily designed for Windows. 
