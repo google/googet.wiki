@@ -66,7 +66,7 @@ The default filter is an empty string and will return all packages, otherwise
 it will be used as substring search.
 
 ```
-googet installed [-filter <name>]
+googet installed [<name>]
 ```
 
 ### available
@@ -75,7 +75,7 @@ The default filter is an empty string and will return all packages, otherwise it
 a substring search.
 
 ```
-googet available [-filter <name>]
+googet available [<name>]
 ```
 
 ### latest
